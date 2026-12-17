@@ -5,6 +5,26 @@
 ---
 
 <details class="admonition admonish-changelog">
+  <summary class="admonition-title"><p>📅 2026-12-17 - Обновления</p></summary>
+
+  <div class="changelog-meta">
+     🔗 https://github.com/wega-team/ss14-wega/pull/605
+     🔗 https://github.com/wega-team/ss14-wega/pull/614
+  </div>
+
+   <details class="changelog-changes">
+    <summary>Развернуть</summary>
+    <ul>
+      <li> ⚒️ Ближнее оружие для СБ боргов, теперь у него две вариации шок-дубинок. Турельный модуль теперь работает по режимам, вместо селектора. </li>
+      <li> ⚒️ Хирургические модули боргов ( обычного и синди ) теперь имеют хирургический омнитул и проектор операционнных столов, сам проектор может работать как монитор сканера тела. </li>
+      <li> 🐛 Шейный гетр больше не перекрывает волосы. </li>
+    </ul>
+  </details>
+</details>
+
+---
+
+<details class="admonition admonish-changelog">
   <summary class="admonition-title"><p>📅 2026-12-01 - Обновления</p></summary>
 
   <div class="changelog-meta">
