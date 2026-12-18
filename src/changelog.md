@@ -5,6 +5,27 @@
 ---
 
 <details class="admonition admonish-changelog">
+  <summary class="admonition-title"><p>📅 2026-12-18 - Обновления</p></summary>
+
+  <div class="changelog-meta">
+     🔗 https://github.com/wega-team/ss14-wega/pull/616
+  </div>
+
+   <details class="changelog-changes">
+    <summary>Развернуть</summary>
+    <ul>
+      <li> 🐛 Одежда на самках вульп садится по фигуре. </li>
+      <li> 🐛 Плащи у вульп не накладываются на ботинки. </li>
+      <li> 🐛 Хвосты спереди рисуются за телом, а не поверх ног и одежды. </li>
+      <li> ⚒️ Носки на лапах разделены по конечностям и красятся. Выберите их заново. </li>
+      <li> ✨ Вульпы храпят и стонут. </li>
+    </ul>
+  </details>
+</details>
+
+---
+
+<details class="admonition admonish-changelog">
   <summary class="admonition-title"><p>📅 2026-12-17 - Обновления</p></summary>
 
   <div class="changelog-meta">
